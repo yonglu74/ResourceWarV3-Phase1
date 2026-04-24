@@ -1,0 +1,4 @@
+repository "ResourceWarV3@tj_ly6345@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
